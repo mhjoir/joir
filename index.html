@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سوق العمولة | دليل المنتجات الموثوقة</title>
+    <meta
+      name="description"
+      content="منصة تسويق بالعمولة تعرض أفضل المنتجات من Amazon وNoon وAliExpress وeBay مع مقارنة أسعار وتقييمات ونصائح شراء."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="logo" href="#">سوق العمولة</a>
+        <nav>
+          <a href="#categories">التصنيفات</a>
+          <a href="#offers">العروض</a>
+          <a href="#comparison">المقارنة</a>
+          <a href="#guides">أدلة الشراء</a>
+          <a href="#contact">تواصل</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div>
+          <p class="badge">منصتك العربية للتسويق بالعمولة</p>
+          <h1>اكتشف منتجات قوية من أشهر مواقع البيع في مكان واحد</h1>
+          <p>
+            نبحث، نقارن، ونرشّح لك أفضل المنتجات من Amazon وNoon وAliExpress وeBay
+            مع روابط عمولة جاهزة وتتبع واضح لنتائج الحملة.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#offers">ابدأ التسوق الذكي</a>
+            <a class="btn ghost" href="#guides">كيف نختار المنتجات؟</a>
+          </div>
+          <ul class="kpis">
+            <li><strong>250+</strong><span>منتج موصى به</span></li>
+            <li><strong>40%</strong><span>متوسط وفر في العروض</span></li>
+            <li><strong>12K</strong><span>زائر شهري</span></li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <h3>حالة الحملة هذا الأسبوع</h3>
+          <p>أفضل مصادر التحويل:</p>
+          <ol>
+            <li>Amazon — معدل تحويل 6.1%</li>
+            <li>Noon — معدل تحويل 4.7%</li>
+            <li>AliExpress — معدل تحويل 3.9%</li>
+          </ol>
+          <small>يمكنك استبدال البيانات ببيانات حقيقية عبر لوحة التحكم لاحقًا.</small>
+        </div>
+      </section>
+
+      <section id="categories" class="container section">
+        <div class="section-head">
+          <h2>التصنيفات الأعلى طلبًا</h2>
+          <p>ابدأ من الفئة المناسبة لجمهورك.</p>
+        </div>
+        <div class="category-grid">
+          <article>📱 الإلكترونيات</article>
+          <article>🏠 المنزل والمطبخ</article>
+          <article>⌚ الأجهزة القابلة للارتداء</article>
+          <article>🎧 الصوتيات</article>
+          <article>💄 الجمال والعناية</article>
+          <article>🎮 الألعاب</article>
+        </div>
+      </section>
+
+      <section id="offers" class="container section">
+        <div class="section-head row">
+          <div>
+            <h2>منتجات موصى بها</h2>
+            <p>روابط عمولة مباشرة + فلترة سريعة.</p>
+          </div>
+          <div class="filters">
+            <select id="platformFilter" aria-label="فلترة حسب المنصة">
+              <option value="all">كل المنصات</option>
+              <option value="Amazon">Amazon</option>
+              <option value="Noon">Noon</option>
+              <option value="AliExpress">AliExpress</option>
+              <option value="eBay">eBay</option>
+            </select>
+            <select id="categoryFilter" aria-label="فلترة حسب الفئة">
+              <option value="all">كل الفئات</option>
+              <option value="إلكترونيات">إلكترونيات</option>
+              <option value="منزل">منزل</option>
+              <option value="جمال">جمال</option>
+            </select>
+          </div>
+        </div>
+        <div id="productGrid" class="products"></div>
+      </section>
+
+      <section id="comparison" class="container section">
+        <div class="section-head">
+          <h2>مقارنة سريعة بين المنصات</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المنصة</th>
+                <th>تنوع المنتجات</th>
+                <th>سرعة الشحن</th>
+                <th>متوسط العمولة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Amazon</td>
+                <td>مرتفع جدًا</td>
+                <td>سريع</td>
+                <td>1% - 10%</td>
+              </tr>
+              <tr>
+                <td>Noon</td>
+                <td>مرتفع</td>
+                <td>سريع داخل المنطقة</td>
+                <td>2% - 12%</td>
+              </tr>
+              <tr>
+                <td>AliExpress</td>
+                <td>مرتفع جدًا</td>
+                <td>متوسط</td>
+                <td>3% - 15%</td>
+              </tr>
+              <tr>
+                <td>eBay</td>
+                <td>متنوع</td>
+                <td>يختلف حسب البائع</td>
+                <td>1% - 6%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="guides" class="container section">
+        <div class="section-head">
+          <h2>أدلة تساعدك على رفع الأرباح</h2>
+        </div>
+        <div class="guides">
+          <article>
+            <h3>اختيار منتجات Evergreen</h3>
+            <p>ركز على منتجات الطلب المستمر وليس الموسمية فقط.</p>
+          </article>
+          <article>
+            <h3>محتوى مقارنة بدل الترويج المباشر</h3>
+            <p>صفحات المقارنة ترفع ثقة المستخدم ونسبة التحويل.</p>
+          </article>
+          <article>
+            <h3>أزرار CTA واضحة</h3>
+            <p>ضع زرًا واضحًا: "عرض السعر الآن" في كل بطاقة منتج.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container section cta">
+        <h2>ابنِ قائمتك البريدية لزيادة المبيعات المتكررة</h2>
+        <form id="subscribeForm" class="subscribe">
+          <input type="email" id="emailInput" placeholder="أدخل بريدك الإلكتروني" required />
+          <button class="btn primary" type="submit">اشترك مجانًا</button>
+        </form>
+        <p id="subscribeMsg" role="status"></p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <p>© 2026 سوق العمولة. جميع الحقوق محفوظة.</p>
+        <p>
+          إخلاء مسؤولية: بعض الروابط في الموقع روابط عمولة، وقد نحصل على عمولة
+          عند الشراء دون تكلفة إضافية عليك.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
